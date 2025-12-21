@@ -1,6 +1,9 @@
 package com.example.ClientSocketService;
 
 
+import org.springframework.stereotype.Component;
+
+@Component
 public class ExactLocation {
 
 

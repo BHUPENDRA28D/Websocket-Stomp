@@ -17,8 +17,8 @@ public class RideRquestDTO {
 
     private Long passengerId;
 
-    private ExactLocation startLocation;
-    private ExactLocation endLocation;
+/*    private ExactLocation startLocation;
+    private ExactLocation endLocation;*/
 
-    private List<Long> driverId;
+    private List<Long> driverIds;
 }
